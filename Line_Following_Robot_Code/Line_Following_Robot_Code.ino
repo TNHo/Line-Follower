@@ -1,4 +1,19 @@
-// declare global variables
+/* ----------------------------------------------------
+ * Project: Line Follower Robot
+ * Programmer: TNHo
+ * Date: 12/19/2025
+ * 
+ * ----------------------------------------------------
+ * This program uses an Arduino UNO to control 
+ * a Line-Following Robot.
+ * We make use of photoresistors and use the
+ * voltage divider expression to come up with
+ * threshold values for the robot to function.
+ *
+ * ----------------------------------------------------
+ */
+
+
 int analogPin1 = 0; // analog port pin
 int analogPin2 = 1; // analog port pin
 int ADval1 = 0; // A/D value
@@ -18,7 +33,6 @@ int RGLow = 1500;
 int ROHigh = 1400;
 int ROLow = 850;
 
-// setup function
 void setup()
 {
   Serial.begin(9600);
@@ -27,12 +41,12 @@ void setup()
   pinMode(mPin1, OUTPUT);
   pinMode(mPin2, OUTPUT);
 }
-// infinite loop function
+
 void loop()
 {
   Serial.println("Start~");
   ADval1 = analogRead(analogPin1); //read the analog 
-  ADval2 = analogRead(analogPin2); //read the analog 
+  ADval2 = analogRead(analogPin2); 
   Serial.println(ADval1);
   Serial.println(ADval2);
 

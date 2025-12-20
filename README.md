@@ -5,4 +5,4 @@ The circuit contains two photoresistors which determine which motors should run,
 
 ## Schematic
 
-![A schematic](/Schematic/Line Follower Schem-01.jpg)
+![A schematic](https://raw.githubusercontent.com/TNHo/Line-Follower/refs/heads/main/Schematic/Line%20Follower%20Schem-01.jpg)

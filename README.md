@@ -5,4 +5,4 @@ The circuit contains two photoresistors which determine which motors should run,
 
 ## Schematic
 
-![A schematic](/Schematic/Line Follower Schem-01.jpg "This is the schematic.")
+![A schematic](/Schematic/Line Follower Schem-01.jpg)
